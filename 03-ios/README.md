@@ -4,7 +4,7 @@
 
 iOS és el sistema operatiu mòbil d'Apple.
 
-Els apunts originals destaquen:
+Característiques:
 
 - entorn controlat per Apple;
 - integració amb altres dispositius Apple;
