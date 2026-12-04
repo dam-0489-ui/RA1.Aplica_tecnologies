@@ -27,7 +27,7 @@ Android presenta una arquitectura formada per diverses capes.
 - gestió del hardware;
 - mecanismes de seguretat.
 
-> Els apunts originals fan referència al Linux 2.6. Aquesta és una referència històrica; les versions modernes d'Android utilitzen versions molt posteriors del kernel.
+> Al inicis el kernel era Linux 2.6. Aquesta és una referència històrica; les versions modernes d'Android utilitzen versions molt posteriors del kernel.
 
 ## HAL
 
