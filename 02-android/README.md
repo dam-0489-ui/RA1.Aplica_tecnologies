@@ -16,7 +16,7 @@ Característiques principals:
 
 ## Android modern
 
-Els apunts originals descriuen versions antigues d'Android i indiquen Android 16 com a versió de 2025. En consultar versions actuals cal distingir sempre entre versions estables i versions de desenvolupament o beta.
+L'última versió d'Android és la 17, publicada a mitjans del 2026. En consultar versions actuals cal distingir sempre entre versions estables i versions de desenvolupament o beta.
 
 ## Història resumida
 
